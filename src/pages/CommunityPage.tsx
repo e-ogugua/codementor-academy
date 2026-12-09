@@ -33,6 +33,7 @@ export function CommunityPage() {
             href='https://github.com/e-ogugua'
             target='_blank'
             rel='noopener noreferrer'
+            style={{ display: 'inline-flex' }}
             className='inline-flex items-center justify-center gap-2 min-h-[44px] bg-white/10 hover:bg-white/20 backdrop-blur-sm px-8 py-3 rounded-xl font-semibold text-white border border-white/20 transition-all duration-300'
           >
             <Github className='w-5 h-5' />
