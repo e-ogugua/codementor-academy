@@ -92,8 +92,8 @@ export const HomePage = memo(({ handleAiChat }: HomePageProps) => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className='text-base sm:text-lg md:text-xl text-gray-300 mb-6 sm:mb-8 max-w-2xl mx-auto leading-relaxed px-4'
           >
-            Master React development with AI-powered guidance, interactive tutorials, and real-world
-            projects.
+            Learn React step by step with short lessons, a quiz, and a chat mentor you can ask
+            questions.
           </motion.p>
 
           <motion.div
