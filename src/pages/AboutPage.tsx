@@ -15,8 +15,8 @@ export function AboutPage() {
             About CodeMentor Academy
           </h1>
           <p className='text-xl text-gray-300 max-w-3xl mx-auto'>
-            Professional React education platform featuring AI-powered mentorship and practical
-            learning experiences.
+            A place to learn React and web basics with short lessons, practice projects and a chat
+            mentor.
           </p>
         </motion.div>
 
@@ -30,8 +30,7 @@ export function AboutPage() {
             <Brain className='w-12 h-12 text-cyber-purple mb-6' />
             <h3 className='text-2xl font-bold text-white mb-4'>AI-Powered Learning</h3>
             <p className='text-gray-300 leading-relaxed'>
-              Our AI mentor provides personalized guidance, answers questions in real-time, and
-              adapts to your learning style for maximum effectiveness.
+              Ask the chat mentor a question while you learn and get an answer right away.
             </p>
           </motion.div>
 
@@ -58,9 +57,8 @@ export function AboutPage() {
         >
           <h2 className='text-3xl font-bold text-white mb-8'>Our Mission</h2>
           <p className='text-lg text-gray-300 leading-relaxed max-w-3xl mx-auto'>
-            To provide accessible, high-quality React education through AI technology and proven
-            teaching methods. We believe everyone should have access to professional programming
-            education, regardless of their background or location.
+            To make learning React simple and affordable. Everyone should be able to learn to code,
+            wherever they live.
           </p>
         </motion.div>
       </div>
